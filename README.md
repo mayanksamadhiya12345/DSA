@@ -208,6 +208,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mayanksamadhiya12345/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3838-weighted-word-mapping](https://github.com/mayanksamadhiya12345/DSA/tree/master/3838-weighted-word-mapping) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mayanksamadhiya12345/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mayanksamadhiya12345/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3904-smallest-stable-index-ii](https://github.com/mayanksamadhiya12345/DSA/tree/master/3904-smallest-stable-index-ii) |
 ## Hash Table
 |  |
@@ -712,6 +713,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/mayanksamadhiya12345/DSA/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mayanksamadhiya12345/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Segment Tree
 |  |
 | ------- |
